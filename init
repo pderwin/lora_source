@@ -6,6 +6,6 @@ export ZEPHYR_SDK_INSTALL_DIR=$PWD/build/zephyr-sdk-0.17.0
 
 export PATH=`pwd`/build/nrf-command-line-tools/bin:$PATH
 
-export LD_LIBRARY_PATH=`pwd`/build/nrf-command-line-tools/lib
+export LD_LIBRARY_PATH=`pwd`/build/nrf-command-line-tools/lib:`pwd`/build/JLink_Linux_V784a_x86_64
 
 cd build
