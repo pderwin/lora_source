@@ -22,3 +22,9 @@
 [submodule "zephyr-4.1.0"]
 	path = zephyr-4.1.0
 	url = git@github.com:pderwin/zephyr-4.1.0.git
+[submodule "govee"]
+	path = govee
+	url = git@github.com:pderwin/govee.git
+[submodule "hal_nordic"]
+	path = hal_nordic
+	url = git@github.com:pderwin/hal_nordic.git
