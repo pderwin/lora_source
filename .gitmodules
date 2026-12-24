@@ -28,3 +28,9 @@
 [submodule "hal_nordic"]
 	path = hal_nordic
 	url = git@github.com:pderwin/hal_nordic.git
+[submodule "cmsis"]
+	path = cmsis
+	url = git@github.com:pderwin/cmsis.git
+[submodule "loramac-node"]
+	path = loramac-node
+	url = git@github.com:pderwin/loramac-node.git
