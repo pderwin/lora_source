@@ -34,3 +34,6 @@
 [submodule "loramac-node"]
 	path = loramac-node
 	url = git@github.com:pderwin/loramac-node.git
+[submodule "mbedtls"]
+	path = mbedtls
+	url = https://github.com/zephyrproject-rtos/mbedtls
